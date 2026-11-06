@@ -38,7 +38,7 @@
   <a href="mailto:malabsi034@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
   </a>
-    <a href="https://drive.google.com/file/d/1J55IojqshriC0z-pPGqHQftAkoeUQLr_/view?usp=drive_link" target="_blank">
+    <a href="https://drive.google.com/file/d/1G7BOd3AQz-iuTVtbi2ULrVs0ONJuCXgx/view?usp=sharing" target="_blank">
     <img src="https://cdn.iconscout.com/icon/free/png-512/free-resume-icon-download-in-svg-png-gif-file-formats--cv-portfolio-job-profile-business-vol-2-pack-icons-3384777.png?f=webp&w=512" width="48" height="46" alt="resume icon" />
   </a>
 </div>
