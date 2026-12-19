@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/mahmoud0alabsi/mahmoud0alabsi/main/assets/images/github_cover.png" alt="Mahmoud Alabsi, Software Engineer">
+<img src="https://raw.githubusercontent.com/mahmoud0alabsi/mahmoud0alabsi/main/assets/images/banner.png" alt="Mahmoud Alabsi, Software Engineer">
 
 # Hi, I'm Mahmoud 👋
 
 I'm a software engineer in Amman, Jordan. I build backends and mobile apps, and I run the cloud infrastructure underneath them, mostly with Django, Flutter, AWS, Terraform and Kubernetes.
 
-- Software Engineer at [ArabGT](https://www.arabgt.com), and part-time DevOps Engineer at [Smart Cloud Group](https://smartcloudiq.com)
+- Software Engineer at [ArabGT](https://www.arabgt.com)
 - Building [Masna](https://github.com/mahmoud0alabsi/masna), an open-source software factory for solo developers
 - B.Sc. in Computer Engineering, University of Jordan
 
