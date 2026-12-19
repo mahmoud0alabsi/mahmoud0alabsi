@@ -1,329 +1,138 @@
-<div align="center">
-  <img src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/images/github_cover.png?raw=true"  />
-</div>
+<img src="https://raw.githubusercontent.com/mahmoud0alabsi/mahmoud0alabsi/main/assets/images/github_cover.png" alt="Mahmoud Alabsi, Software Engineer">
 
-###
+# Hi, I'm Mahmoud 👋
 
-<h1 align="left">Hi 👋, I'm Mahmoud</h1>
+I'm a software engineer in Amman, Jordan. I build backends and mobile apps, and I run the cloud infrastructure underneath them, mostly with Django, Flutter, AWS, Terraform and Kubernetes.
 
-###
+- Software Engineer at [ArabGT](https://www.arabgt.com), and part-time DevOps Engineer at [Smart Cloud Group](https://smartcloudiq.com)
+- Building [Masna](https://github.com/mahmoud0alabsi/masna), an open-source software factory for solo developers
+- B.Sc. in Computer Engineering, University of Jordan
 
-<h4 align="left">A passionate Software Engineer specializing in Mobile and Full-Stack Web Development.</h4>
+[LinkedIn](https://www.linkedin.com/in/mahmoud-alabsi) · [Email](mailto:malabsi034@gmail.com) · [Resume](https://drive.google.com/file/d/1G7BOd3AQz-iuTVtbi2ULrVs0ONJuCXgx/view?usp=sharing)
 
-###
+## Featured project: Masna (مصنع)
 
-🧑‍💻 **Software Engineer & Computer Engineering Student** — Specializing in mobile development and full-stack web development
+<p><a href="https://github.com/mahmoud0alabsi/masna">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud0alabsi/masna/main/docs/brand/banner-dark.png">
+    <img src="https://raw.githubusercontent.com/mahmoud0alabsi/masna/main/docs/brand/banner-light.png" alt="Masna (مصنع): the factory for your code. Queue a task, review the result.">
+  </picture>
+</a></p>
 
+Masna turns a written task into a reviewed, tested pull request, running on your own machine. It is built for one developer first.
 
-🏢 **Hands-on Industry Experience** — Led development of healthcare solutions at **Numenor Health** (UK) and an education platform at **Masaqat** (Jordan)
+- **Plans before it builds.** An agent reads the repo and writes a plan, and nothing is built until you approve it.
+- **Builds and reviews in a sandbox.** Claude Code or Codex makes the change in a Docker container, your tests run, and another agent reviews the result and sends problems back to be fixed.
+- **Keeps pull requests moving.** It fixes failing CI, answers review comments and resolves merge conflicts, with a limit before it hands the PR back to you.
+- **Merge rules enforced by code.** Every PR is judged against a policy in your repo. An AI can raise a PR's risk, never lower it.
+- **Watches main.** After a merge it follows CI and prepares a revert if the merge broke something.
+- **Shows its work.** A local dashboard tracks every task, agent run, PR and dollar spent.
 
+**Built with:** TypeScript, Node.js, Docker, Claude Code, Codex · [See the repo](https://github.com/mahmoud0alabsi/masna)
 
-🧠 **Atypon Engineering Trainee** — Trained in backend development, clean code practices, software architecture, and modern Java frameworks
+## Experience
 
+### Software Engineer · [ArabGT](https://www.arabgt.com)
+*Aug 2025 – Present · Amman, Jordan · Full-time*
 
-🌐 **Built and Launched Real-World Platforms** — Developed health tech, edtech, and AI-powered solutions
+- Designed a new system architecture and led the move to it, improving scalability, maintainability and performance.
+- Cut AWS infrastructure costs by **over 35%** with autoscaling, managed schedules for non-production environments, CloudFront, and better use of reserved capacity across ECS, RDS and ElastiCache Redis.
+- Built a Terraform-based disaster recovery setup that can rebuild the full infrastructure and restore databases and object storage, with a **tested recovery time under one hour**.
+- Engineered encrypted backup pipelines with independent copies across several AWS regions and on-premises.
+- Design and optimize REST APIs in Django, including PostgreSQL data models, query optimization, Redis caching, and Celery for background and scheduled work.
+- Develop new features for cross-platform mobile apps in Flutter.
+- Build and maintain Docker-based CI/CD pipelines in GitHub Actions, with automated tests, architecture checks and API documentation validation.
 
+### DevOps Engineer · [Smart Cloud Group](https://smartcloudiq.com)
+*Sep 2026 – Nov 2026 · Remote · Part-time*
 
-🚀 **DevOps-Ready Developer** — Proficient in Docker, GitHub Actions, CI/CD pipelines, AWS, and Terraform
+- Designed and built on-premises infrastructure for running applications on self-hosted servers.
+- Set up and manage Kubernetes clusters, including nodes, workloads and application deployments.
+- Introduced Devtron as a central platform, so developers can monitor cluster resources and deploy from a web interface.
+- Manage networking, ingress controllers and service exposure for secure, reliable connectivity.
+- Built a central observability stack for metrics, logs and traces with OpenTelemetry, Prometheus, Loki, Tempo and Grafana.
 
+### Software Engineer · [Madeed](https://www.madeed.co)
+*May 2025 – Mar 2026 · Riyadh, Saudi Arabia · Remote, part-time*
 
-📚 **Lifelong Learner & Problem Solver** — Passionate about engineering impactful, user-centric solutions while continually expanding technical depth
+- Developed cross-platform mobile apps in Flutter and React Native, using Bloc and Zustand for state management.
+- Built a web administration platform with React and Refine to manage client information and laboratory results.
+- Designed Supabase database schemas and authentication workflows for secure data management.
+- Managed production deployment and monitoring, including iOS release configuration and App Store publishing.
 
-###
+### Software Engineer · [Numenor Health](https://numenor.health)
+*Feb 2024 – Apr 2025 · United Kingdom · Remote, part-time*
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/mahmoud-alabsi/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:malabsi034@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-    <a href="https://drive.google.com/file/d/1G7BOd3AQz-iuTVtbi2ULrVs0ONJuCXgx/view?usp=sharing" target="_blank">
-    <img src="https://cdn.iconscout.com/icon/free/png-512/free-resume-icon-download-in-svg-png-gif-file-formats--cv-portfolio-job-profile-business-vol-2-pack-icons-3384777.png?f=webp&w=512" width="48" height="46" alt="resume icon" />
-  </a>
-</div>
+- Developed the web and mobile apps of a digital health platform with Django and Flutter, where patients see their health assessments and personalized recommendations.
+- Built automated pipelines that extract, transform and structure uploaded laboratory results, and feed them into interactive dashboards.
+- Integrated Firebase Authentication and Cloud Storage for secure sign-in and file management.
+- Built the admin panel that doctors and administrators use to manage users, upload test results and oversee dashboard content.
 
-###
+## Tech stack
 
-<h2 align="left">🚀 Tech Stack</h2>
+**Backend and data**
 
-###
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,java,spring,nodejs,postgres,mysql,redis,supabase,firebase" height="40" alt="Python, Django, FastAPI, Java, Spring, Node.js, PostgreSQL, MySQL, Redis, Supabase, Firebase">
 
-<h3 align="center">Server-Side</h3>
+**Mobile and web**
 
-###
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,js" height="40" alt="Flutter, Dart, React and React Native, TypeScript, JavaScript">
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=django" height="40" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/spring/6DB33F" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="40" alt="nginx logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo"  />
-</div>
+**Cloud and DevOps**
 
-###
+<img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,docker,terraform,githubactions,prometheus,grafana" height="40" alt="AWS, Google Cloud, Kubernetes, Docker, Terraform, GitHub Actions, Prometheus, Grafana">
 
-<h3 align="center">Client-Side</h3>
+## More projects
 
-###
+### CodeSpace
+*Apr 2025 – May 2025 · Final project of the Atypon Software Engineer Training Program*
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="40" alt="jquery logo"  />
-</div>
+A collaborative code editor where several people work on the same files at the same time, with project and version control features.
 
-###
+- Project management, branch creation and commit tracking.
+- REST APIs in Spring Boot and a React frontend.
+- A separate real-time server in Node.js, using WebSockets and Yjs to keep everyone's edits in sync.
 
-<h3 align="center">DevOps</h3>
+**Built with:** Spring Boot, React, Node.js, WebSockets, Yjs<br>
+[Video tour](https://youtu.be/xTDq5a8hy6A) · [Backend](https://github.com/mahmoud0alabsi/CSE-SpringBoot) · [Frontend](https://github.com/mahmoud0alabsi/CSE-React) · [Sync server](https://github.com/mahmoud0alabsi/CSE-yjs-server)
 
-###
+### Masaqat (مساقات)
+*Apr 2023 – Jan 2025 · Founder and developer*
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="40" alt="githubactions logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="terraform logo"  />
-</div>
+An online academic platform with digital tools for student councils across Jordanian universities. It reached **over 3,000 active users** at multiple institutions.
 
-###
+- Developed the website in Django, from the backend logic to a responsive interface with Bootstrap and AJAX.
+- Designed and managed the MySQL databases, including schema design, optimization and production deployment.
+- Integrated external services, including the OpenAI API, and ran the deployment on Google Cloud.
 
-<h2 align="left">🛠️ My Experience</h2>
+**Built with:** Django, MySQL, Bootstrap, JavaScript, OpenAI API, Google Cloud
 
-###
+### ArkenAI
+*Jul 2024 – Sep 2024 · Remote, United Kingdom*
 
+An AI-powered web platform that writes medical reports from doctor–patient conversations.
 
-### 🏥 Numenor Health (UK) — *Mobile & Web Developer*
-**Feb 2024 – Present | Part-Time, Remote**
-<br>
-Developing Flutter-based mobile and web apps for a digital longevity clinic. Built a full data pipeline to process health assessments, integrated Firebase for auth and storage, and created a secure admin dashboard for managing user data.
-<br>
-<br>
+- Transcribes the recorded conversation with speech-to-text, then cleans and prepares the transcript.
+- Uses large language models to turn it into a structured report that clinicians can read easily.
+- Built in Django and JavaScript, and deployed on Google Cloud.
 
-### 🏛️ Masaqat (Jordan) — *Full-Stack Web Developer*
-**Apr 2023 – Dec 2024 | Amman, Jordan**
-<br>
-Engineered and maintained a Django-based platform serving student councils across Jordan. Managed backend architecture, database design, and deployment, while implementing interactive UI features and GCP integrations.
-<br>
-<br>
+**Built with:** Django, JavaScript, SQL, OpenAI API, Google Cloud · [Repository](https://github.com/mahmoud0alabsi/ArkenAI-MedicalReportGenerationPlatform)
 
-### 💡 Atypon Training Program — *Software Engineer Trainee*
-**Nov 2024 – May 2025**
-<br>
-Comprehensive training focused on backend development using Java and Spring frameworks. Gained hands-on experience with software engineering principles, clean architecture, CI/CD pipelines, and DevOps tools like Docker and AWS.
+### Swtak (صوتك, "Your Voice")
+*🏆 6th place, Crown Prince Government Applications Award*
 
-###
+A civic engagement app where citizens propose, evaluate and vote on parliamentary and municipal development projects.
 
-<h2 align="left">GitHub Insights</h2>
+- Brings community priorities to the surface and supports transparent decisions through public participation.
+- Built the Flutter app with a focus on accessibility, responsiveness and smooth use across devices.
 
-###
+**Built with:** Flutter, Firebase, BLoC · [Repository](https://github.com/mahmoud0alabsi/Swtak-CivicEngagementPlatform)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahmoud0alabsi&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahmoud0alabsi&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=mahmoud0alabsi&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/output/snake.svg?raw=true" alt="Snake animation" />
-</div>
+### Itmaan (اطمئن, "Rest Assured")
 
-###
+A mobile app that improves communication between hospital staff and patients' families.
 
-<h2 align="left">🧩 My Projects</h2>
+- Gives families real-time updates on a patient's status, so they face less uncertainty during treatment.
+- Built in Flutter with a clean, simple interface and Provider for state management.
 
-###
-
-### 🌐 Web Projects
-
-#### 🧬 Numenor Health — Web Platform
-###
-
-<div align="center">
-<img width="200px" src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/logo/numenor.png?raw=true"/>
-</div>
-
-###
-
-Part of a digital longevity clinic platform. Developed the **user-facing website** using Flutter Web to allow patients to view health assessments and personalized recommendations. Additionally, built a robust **admin panel** using Django for doctors and administrators to manage user data, upload test results, and oversee dashboard content. Integrated Firebase for authentication and secure data handling.
-
-**Role:** Full-Stack Web Developer  
-
-**Tech Stack:** Flutter (Web), Django, Firebase, NoSQL  
-
-🔗 [Company Website](https://www.numenor.health)
-
----
-
-#### 💻 CodeSpace Editor
-###
-
-<div align="center">
-<img width="300px" src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/logo/codespace.png?raw=true"/>
-</div>
-
-###
-
-🎥 [Watch the CodeSpace Editor Tour](https://youtu.be/xTDq5a8hy6A)
-
-###
-
-Built as a final project in the Atypon Software Engineer Training program. CodeSpace is a collaborative code editing platform that allows multiple users to edit code files simultaneously. Features include project management, branch creation, commit tracking, and real-time editing powered by Yjs. Backend APIs are built with Spring Boot, the frontend with React.js, and the collaborative editing server using Node.js and WebSocket/Yjs technology. 
-
-**Role:** Backend, Frontend & Collaborative Server Developer  
-
-**Tech Stack:** Spring Boot, React.js, Node.js, Yjs  
-
-**Repositories:** 
-[Backend](https://github.com/mahmoud0alabsi/CSE-SpringBoot) • [Frontend](https://github.com/mahmoud0alabsi/CSE-React) • [Yjs Server](https://github.com/mahmoud0alabsi/CSE-yjs-server)
-
-🔗 [CodeSpace Editor](https://code-space.cloud)
-
----
-
-#### 🎓 Masaqat (مساقات) 
-
-###
-
-<div align="center">
-<img width="200px" src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/logo/masaqat.png?raw=true"/>
-</div>
-
-###
-
-An online platform that provides digital tools for student councils across Jordanian universities. Developed the platform’s backend using Django, designed and structured relational databases, and managed the full deployment on Google Cloud. Delivered an intuitive user experience with dynamic features using AJAX and Bootstrap.  
-
-**Role:** Full-Stack Web Developer  
-
-**Tech Stack:** Django, MySQL, Bootstrap, JavaScript, AJAX, Google Cloud Platform  
-
-🔗 [Website](https://masa9at.com)
-
----
-
-#### 🧠 ArkenAI
-###
-
-<div align="center">
-<img width="200px" src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/logo/arkenai.png?raw=true"/>
-</div>
-
-###
-
-An AI-powered web platform that automates the generation of medical reports from doctor-patient interactions. The system begins by transcribing audio conversations using speech-to-text processing, then preprocesses the transcript. The refined text is passed to the OpenAI API, which generates structured, human-readable medical reports. Built with Django for backend logic and API integration, JavaScript for dynamic frontend interaction, and deployed on Google Cloud for scalability and performance.  
-
-
-**Role:** Full-Stack Developer  
-
-**Tech Stack:** Django, JavaScript, SQL, OpenAI API, Google Cloud Platform 
-
-🔗 [Repository](https://github.com/mahmoud0alabsi/ArkenAI-MedicalReportGenerationPlatform)
-
-
----
-
-
-### 📱 Mobile Projects
-
-#### 🧬 Numenor Health — Mobile App
-###
-
-<div align="center">
-<img width="200px" src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/logo/numenor.png?raw=true"/>
-</div>
-
-###
-
-Developed a Flutter-based mobile application to support Numenor Health’s user-facing functionality. The app enables users to view personalized health optimization plans, access processed diagnostic data, and receive tailored feedback. Integrated Firebase services for secure login and cloud-based data syncing, and applied the BLoC architecture for clean state management.
-
-**Role:** Mobile Developer  
-
-**Tech Stack:** Flutter, Firebase, BLoC, NoSQL  
-
-🔗 [Company Website](https://www.numenor.health)
-
----
-
-#### 🗳️ Swtak (Your Voice) (صوتك)
-🏆 Achieved **6th place** in the **Crown Prince Government Applications Award**.
-
-###
-
-<div align="center">
-<img width="200px" src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/logo/swtak.png?raw=true"/>
-</div>
-
-###
-
-A civic engagement platform that empowers citizens to propose, evaluate, and vote on project related to parliamentary and municipal development. Designed to support transparent decision-making by enabling public participation and surfacing community priorities. Developed using Flutter with a focus on accessibility, responsiveness, and seamless interaction across devices.
-
-**Role:** Flutter Developer  
-
-**Tech Stack:** Flutter, Firebase, BLoC, UI/UX  
-
-🔗 [Repository](https://github.com/mahmoud0alabsi/Swtak-CivicEngagementPlatform)
-
----
-
-#### 🩺 Itmaan (Rest Assured) (اطمئن)
-###
-
-<div align="center">
-<img width="200px" src="https://github.com/mahmoud0alabsi/mahmoud0alabsi/blob/main/assets/logo/Itmaan.png?raw=true"/>
-</div>
-
-###
-
-A mobile app designed to enhance communication and transparency between hospital staff and the families of patients. Families can receive real-time updates about a patient’s status, reducing uncertainty and improving their experience during treatment. Focused on delivering a clean UI and smooth user experience using Flutter and the Provider package.  
-
-**Role:** Flutter Developer  
-
-**Tech Stack:** Flutter, Provider, UI/UX Design  
-
-🔗 [Repository](https://github.com/mahmoud0alabsi/Itmaan-healthcare)
-
-###
-
-## 📬 Contact Me
-
-I'm always open to new opportunities and collaborations 😊. Feel free to reach out!
-
-- 📧 Email: [malabsi034@gmail.com](mailto:malabsi034@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/mahmoud-alabsi](https://www.linkedin.com/in/mahmoud-alabsi)
-- 💻 GitHub: [github.com/mahmoud0alabsi](https://github.com/mahmoud0alabsi)
+**Built with:** Flutter, Provider · [Repository](https://github.com/mahmoud0alabsi/Itmaan-healthcare)
